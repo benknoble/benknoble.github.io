@@ -27,6 +27,7 @@ places for that:
 - [https://en.wikipedia.org/wiki/Git#History](https://en.wikipedia.org/wiki/Git#History)
 - [https://www.linuxjournal.com/content/git-origin-story](https://www.linuxjournal.com/content/git-origin-story)
 - [Kernel SCM saga thread](https://lore.kernel.org/lkml/Pine.LNX.4.58.0504060800280.2215@ppc970.osdl.org/T/#u), with [the very first mention](https://lore.kernel.org/lkml/Pine.LNX.4.58.0504072127250.28951@ppc970.osdl.org/)
+- [Source Control from Hell](https://frantic.im/git/)
 
 I will briefly mention that predecessors such as
 [SCSS](https://en.wikipedia.org/wiki/Source_Code_Control_System) go back all the
