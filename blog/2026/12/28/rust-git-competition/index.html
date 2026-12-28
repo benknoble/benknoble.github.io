@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html>
+  <head>
+  <title>Junk Drawer : Friendly competition in open source</title>
+  <meta charset='utf-8'>
+  <meta http-equiv="X-UA-Compatible" content="chrome=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+
+  <!-- link to main stylesheet -->
+  <link rel="stylesheet" type="text/css" href="https://benknoble.github.io/assets/css/styles.css" media="screen">
+
+  <script src="/assets/js/scale.fix.js"></script>
+  <script type="text/javascript" async
+    src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.0/MathJax.js?config=TeX-AMS-MML_HTMLorMML" >
+  </script>
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="mask-icon" href="/assets/img/safari-pinned-tab.svg" color="#c6eafa">
+  <meta name="theme-color" content="#c6eafa">
+
+  <!--[if lt IE 9]>
+    <script src="//html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+  <![endif]-->
+  <link type="application/atom+xml" rel="alternate" href="https://benknoble.github.io/feed.xml" title="Junk Drawer" />
+</head>
+
+  <body>
+    <header>
+  <h1>
+  <a href="https://benknoble.github.io/">
+  <img src="/assets/img/logo.png" alt="Junk Drawer Logo" width="32" height="32"> Junk Drawer</a>
+</h1>
+  <p>For all those little papers scattered across your desk</p>
+</header>
+
+    <section>
+      <p>
+      I stand for the Constitution, for due process, and for community that
+      takes care of each other. <a href="https://stopomarchy.org">Hope is a
+        discipline.</a>
+        <a href="https://aworkinglibrary.com/writing/against-disliteracy">
+          Reading is for liberty.</a>
+      </p>
+      <nav>
+  <ul>
+    
+    <li class="">
+      <a href="https://benknoble.github.io/about/">About</a>
+    </li>
+    
+    <li class="">
+      <a href="https://benknoble.github.io/categories/">Posts</a>
+    </li>
+    
+    <li class="">
+      <a href="https://benknoble.github.io/workshops/">Workshops</a>
+    </li>
+    
+    <li class="">
+      <a href="https://benknoble.github.io/papers/">Papers</a>
+    </li>
+    
+    <li class="">
+      <a href="https://benknoble.github.io/writings/">Writings</a>
+    </li>
+    
+    <li class="">
+      <a href="https://benknoble.github.io/reading/">Reading List</a>
+    </li>
+    
+    <li class="">
+      <a href="https://benknoble.github.io/consulting/">Consulting</a>
+    </li>
+    
+  </ul>
+</nav>
+
+      <h1>Friendly competition in open source</h1>
+      <p class="meta"><span class="authors">
+  
+  
+    D. Ben Knoble
+  
+</span>
+ on 28 Dec 2026 in Blog</p>
+<div id="post">
+  <p>Thoughts from reading <a href="https://jyn.dev/rust-llms-and-open-source-funding/">jyn’s “What should Rust do about AI reimplentations?”</a>.</p>
+
+<p>I focused on 2 core themes from jyn’s essays:</p>
+
+<ol>
+  <li>Open source is about human-to-human interaction (especially when that
+involves companies and money necessary to a project). <em>Community matters</em> to
+Rust, and so does making useful things for people, including things that pay
+the bills.</li>
+  <li>Decoupled, decentralized extensibility breeds healthy competition. From that
+crucible, ideas and experiments beget innovation (avoiding stagnation).</li>
+</ol>
+
+<p>The first theme reminds me a bit of <a href="/blog/2026/08/25/building-on-git/">building on Git</a>: there I mentioned the difference
+between features worked by paid contributors and those shepherded by volunteers.
+I also emphasized working together, even when working differently:
+interoperability is one technical facet of that, and staying focused on people
+and their needs is one <em>human</em> facet.</p>
+
+<p>Today I want to focus a bit more on the second theme: it too reminds me of Git.</p>
+
+<p>Git development was reinvigorated by healthy competition. Upstarts like Jujutsu
+brought us <code class="language-plaintext highlighter-rouge">git-history</code>; pressure to scale is bringing us custom object
+database backends via GitLab (who I emphasize are working to augment the common
+technology rather than reinvent and displace). I still believe Gerrit, SourceHut
+and others have something to teach us about code review and integration. And
+even the AI-forward folks at GitButler are showing us a novel way of working
+with Git (and proposing <a href="https://git-meta.com/">a better <code class="language-plaintext highlighter-rouge">git-notes</code>, too</a>,
+though I still hope we might fix the old one).</p>
+
+<p>Git has been extensible since its early days, being described by some <em>not</em> as
+version control but as a toolkit for making version control. Today, Git features
+lifecycle hooks, including those driven by config <a href="https://nesbitt.io/2025/11/26/extending-git-functionality.html">and a whole host of other
+extension
+points</a>. I just
+mentioned pluggable ODBs, too. Libification via <code class="language-plaintext highlighter-rouge">libgit2</code> unfortunately has been
+a failure, though. Other Git implementations, whether JGit or gitoxide, have
+lamentably had to reimplement many features or accept a lack of parity; other
+custom clients work by shelling out to Git. Happily, libification within Git
+itself is ongoing, though <code class="language-plaintext highlighter-rouge">the_repository</code> and <a href="https://lore.kernel.org/git/anlmwaEtwcCPse1N@pks.im/"><code class="language-plaintext highlighter-rouge">struct
+repo_config_values</code>/<code class="language-plaintext highlighter-rouge">struct repo_settings</code> make things a bit
+awkward</a><sup id="fnref:1"><a href="#fn:1" class="footnote" rel="footnote" role="doc-noteref">1</a></sup>. As I have
+some upcoming paternity leave, perhaps I’ll take on the challenge of making more
+sense of these structures? I’m also disturbed that the builtin implementations
+(most of Git’s subcommands) would not be part of a “libgit”—not because I
+think they should be, but because they contain rather complex implementations
+themselves, which a library consumer might want access to! That will have to
+wait for another time, though, as I’m not sure how the community feels about
+pushing more of those implementations into library code yet (and there’s only
+marginal payoff until further work libifying Git is complete).</p>
+
+<p>In summary, I’m pleased to say that Git (contrary to jyn’s evaluation of Rust)
+is not stagnating, though we don’t have the same RFC process or number of RFCs.
+(We do lack for reviewer attention, though, so if please consider joining us on
+the list.) I like to think we have embraced prototypes, libraries, and forks,
+though the <code class="language-plaintext highlighter-rouge">libgit2</code> history suggests some harsh-won lessons. Pluggable ODBs
+demonstrate that once-fundamental aspects of Git can be opened up as extension
+points so that the core need not die a slow death of irrelevance.</p>
+
+<p>Competition is healthy. Have we forgotten that in this political era? Probably,
+but it’s not too late.</p>
+
+<h2 id="notes">Notes</h2>
+
+<div class="footnotes" role="doc-endnotes">
+  <ol>
+    <li id="fn:1">
+      <p>See also <a href="https://lore.kernel.org/git/xmqq1p917kwl.fsf@gitster.g/">the freeze patch</a>. <a href="#fnref:1" class="reversefootnote" role="doc-backlink">↩</a></p>
+    </li>
+  </ol>
+</div>
+
+</div>
+<hr>
+<h4>Tags:</h4>
+<ul class="tags">
+  
+    <li>
+      <a href="https://benknoble.github.io/tags#open-source" class="tag">
+        open-source
+      </a>
+    </li>
+  
+    <li>
+      <a href="https://benknoble.github.io/tags#git" class="tag">
+        git
+      </a>
+    </li>
+  
+    <li>
+      <a href="https://benknoble.github.io/tags#rust" class="tag">
+        rust
+      </a>
+    </li>
+  
+</ul>
+
+<div id="post-categories">
+  <h4>Categories:
+  
+    <a href="/categories/#blog">Blog</a>
+    
+  
+  </h4>
+</div>
+
+<div id="disqus_thread"></div>
+<div class="load-comments" onclick="load_comments(this)">Load Comments</div>
+<script>
+  var disqus_shortname = 'https-benknoble-github-io';
+  var disqus_config = function () {
+    this.page.url = "https://benknoble.github.io/blog/2026/12/28/rust-git-competition/";
+    this.page.identifier = "/blog/2026/12/28/rust-git-competition";
+  };
+
+  function load_comments(div) {
+    var d = document, s = d.createElement('script');
+    s.type = 'text/javascript';
+    s.async = true;
+    s.src = '//' + disqus_shortname + '.disqus.com/embed.js';
+    s.setAttribute('data-timestamp', +new Date());
+    (d.head || d.body).appendChild(s);
+    div.parentNode.removeChild(div)
+  };
+</script>
+<noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript" rel="nofollow">comments powered by Disqus.</a>
+</noscript>
+
+
+<div id="post-navigation">
+  
+  <span id="previous">
+    <a href="https://benknoble.github.io/blog/2026/10/28/resist-summary/" title="Twisting facts to suit machines">
+      Previous</a>
+  </span>
+  
+  
+  <span id="no-next">Next</span>
+  
+</div>
+<div id="back-to-posts">
+  <a href="/categories/#friendly-competition-in-open-source">
+    Back to posts</a>
+</div>
+
+    </section>
+    <footer>
+  <ul>
+    
+    <li>
+      <a href="https://benknoble.github.io/">Home</a>
+    </li>
+    
+    <li>
+      <a href="https://benknoble.github.io/contact/">Contact</a>
+    </li>
+    
+    <li>
+      <a href="https://benknoble.github.io/sitemap.xml">Sitemap</a>
+    </li>
+    
+    <li>
+      <a href="https://benknoble.github.io/feed.xml">RSS Feed</a>
+    </li>
+    
+    <li>
+      <a href="https://benknoble.github.io/colophon/">Colophon</a>
+    </li>
+    
+    <li>
+      <a href="https://github.com/benknoble/benknoble.github.io/blob/master/LICENSE">Copyright D. Ben Knoble</a>
+    </li>
+    
+    <li>
+      <a href="https://www.goatcounter.com">No personal information collected</a>
+    </li>
+    
+    <li>
+      <p xmlns:cc="http://creativecommons.org/ns#"><a href="https://creativecommons.org/licenses/by-nc-sa/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">CC BY-NC-SA 4.0<img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1" alt=""><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1" alt=""><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/nc.svg?ref=chooser-v1" alt=""><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/sa.svg?ref=chooser-v1" alt=""></a></p>
+    </li>
+  </ul>
+  <script type="text/javascript">
+    // Source: https://stackoverflow.com/a/8876069/4400820
+    // Posted by ryanve, modified by community. See post 'Timeline' for change history
+    // Retrieved 2026-03-05, License - CC BY-SA 4.0
+    const vw = Math.max(document.documentElement.clientWidth || 0, window.innerWidth || 0)
+    // End StackOverflow snippet
+
+    // see assets/css/styles.scss:/@media
+    const num_games = vw > 740 ? 10 : 3
+
+    document.write(`
+      <script type="text/javascript" src="https://boardgamegeek.com/jswidget.php?username=benkenobli&numitems=${num_games}&header=1&text=none&images=small&show=recentplays&imagesonly=1&imagepos=center&inline=1&addstyles=1&domains%5B%5D=boardgame"></` + `script>`)
+  </script>
+</footer>
+
+    <!--[if !IE]><script>fixScale(document);</script><![endif]-->
+    <script data-goatcounter="https://benknoble_github_io.goatcounter.com/count" async src="//gc.zgo.at/count.js">
+    </script>
+  </body>
+</html>

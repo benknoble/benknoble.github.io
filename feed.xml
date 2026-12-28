@@ -1,4 +1,74 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://benknoble.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://benknoble.github.io/" rel="alternate" type="text/html" /><updated>2026-12-06T20:04:41+00:00</updated><id>https://benknoble.github.io/feed.xml</id><title type="html">Junk Drawer</title><subtitle>For all those little papers scattered across your desk</subtitle><author><name>benknoble</name></author><entry><title type="html">Twisting facts to suit machines</title><link href="https://benknoble.github.io/blog/2026/10/28/resist-summary/" rel="alternate" type="text/html" title="Twisting facts to suit machines" /><published>2026-10-28T00:00:00+00:00</published><updated>2026-10-28T00:00:00+00:00</updated><id>https://benknoble.github.io/blog/2026/10/28/resist-summary</id><content type="html" xml:base="https://benknoble.github.io/blog/2026/10/28/resist-summary/"><![CDATA[<p>A thought from <a href="https://blog.colinbreck.com/i-dont-want-to-read-what-you-didnt-write/">I Don’t Want to Read What You Didn’t
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://benknoble.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://benknoble.github.io/" rel="alternate" type="text/html" /><updated>2026-12-28T21:59:05+00:00</updated><id>https://benknoble.github.io/feed.xml</id><title type="html">Junk Drawer</title><subtitle>For all those little papers scattered across your desk</subtitle><author><name>benknoble</name></author><entry><title type="html">Friendly competition in open source</title><link href="https://benknoble.github.io/blog/2026/12/28/rust-git-competition/" rel="alternate" type="text/html" title="Friendly competition in open source" /><published>2026-12-28T00:00:00+00:00</published><updated>2026-12-28T00:00:00+00:00</updated><id>https://benknoble.github.io/blog/2026/12/28/rust-git-competition</id><content type="html" xml:base="https://benknoble.github.io/blog/2026/12/28/rust-git-competition/"><![CDATA[<p>Thoughts from reading <a href="https://jyn.dev/rust-llms-and-open-source-funding/">jyn’s “What should Rust do about AI reimplentations?”</a>.</p>
+
+<p>I focused on 2 core themes from jyn’s essays:</p>
+
+<ol>
+  <li>Open source is about human-to-human interaction (especially when that
+involves companies and money necessary to a project). <em>Community matters</em> to
+Rust, and so does making useful things for people, including things that pay
+the bills.</li>
+  <li>Decoupled, decentralized extensibility breeds healthy competition. From that
+crucible, ideas and experiments beget innovation (avoiding stagnation).</li>
+</ol>
+
+<p>The first theme reminds me a bit of <a href="/blog/2026/08/25/building-on-git/">building on Git</a>: there I mentioned the difference
+between features worked by paid contributors and those shepherded by volunteers.
+I also emphasized working together, even when working differently:
+interoperability is one technical facet of that, and staying focused on people
+and their needs is one <em>human</em> facet.</p>
+
+<p>Today I want to focus a bit more on the second theme: it too reminds me of Git.</p>
+
+<p>Git development was reinvigorated by healthy competition. Upstarts like Jujutsu
+brought us <code class="language-plaintext highlighter-rouge">git-history</code>; pressure to scale is bringing us custom object
+database backends via GitLab (who I emphasize are working to augment the common
+technology rather than reinvent and displace). I still believe Gerrit, SourceHut
+and others have something to teach us about code review and integration. And
+even the AI-forward folks at GitButler are showing us a novel way of working
+with Git (and proposing <a href="https://git-meta.com/">a better <code class="language-plaintext highlighter-rouge">git-notes</code>, too</a>,
+though I still hope we might fix the old one).</p>
+
+<p>Git has been extensible since its early days, being described by some <em>not</em> as
+version control but as a toolkit for making version control. Today, Git features
+lifecycle hooks, including those driven by config <a href="https://nesbitt.io/2025/11/26/extending-git-functionality.html">and a whole host of other
+extension
+points</a>. I just
+mentioned pluggable ODBs, too. Libification via <code class="language-plaintext highlighter-rouge">libgit2</code> unfortunately has been
+a failure, though. Other Git implementations, whether JGit or gitoxide, have
+lamentably had to reimplement many features or accept a lack of parity; other
+custom clients work by shelling out to Git. Happily, libification within Git
+itself is ongoing, though <code class="language-plaintext highlighter-rouge">the_repository</code> and <a href="https://lore.kernel.org/git/anlmwaEtwcCPse1N@pks.im/"><code class="language-plaintext highlighter-rouge">struct
+repo_config_values</code>/<code class="language-plaintext highlighter-rouge">struct repo_settings</code> make things a bit
+awkward</a><sup id="fnref:1"><a href="#fn:1" class="footnote" rel="footnote" role="doc-noteref">1</a></sup>. As I have
+some upcoming paternity leave, perhaps I’ll take on the challenge of making more
+sense of these structures? I’m also disturbed that the builtin implementations
+(most of Git’s subcommands) would not be part of a “libgit”—not because I
+think they should be, but because they contain rather complex implementations
+themselves, which a library consumer might want access to! That will have to
+wait for another time, though, as I’m not sure how the community feels about
+pushing more of those implementations into library code yet (and there’s only
+marginal payoff until further work libifying Git is complete).</p>
+
+<p>In summary, I’m pleased to say that Git (contrary to jyn’s evaluation of Rust)
+is not stagnating, though we don’t have the same RFC process or number of RFCs.
+(We do lack for reviewer attention, though, so if please consider joining us on
+the list.) I like to think we have embraced prototypes, libraries, and forks,
+though the <code class="language-plaintext highlighter-rouge">libgit2</code> history suggests some harsh-won lessons. Pluggable ODBs
+demonstrate that once-fundamental aspects of Git can be opened up as extension
+points so that the core need not die a slow death of irrelevance.</p>
+
+<p>Competition is healthy. Have we forgotten that in this political era? Probably,
+but it’s not too late.</p>
+
+<h2 id="notes">Notes</h2>
+
+<div class="footnotes" role="doc-endnotes">
+  <ol>
+    <li id="fn:1">
+      <p>See also <a href="https://lore.kernel.org/git/xmqq1p917kwl.fsf@gitster.g/">the freeze patch</a>. <a href="#fnref:1" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+  </ol>
+</div>]]></content><author><name>D. Ben Knoble</name></author><category term="[&quot;Blog&quot;]" /><category term="open-source" /><category term="git" /><category term="rust" /><summary type="html"><![CDATA[Thoughts from reading jyn’s “What should Rust do about AI reimplentations?”.]]></summary></entry><entry><title type="html">Twisting facts to suit machines</title><link href="https://benknoble.github.io/blog/2026/10/28/resist-summary/" rel="alternate" type="text/html" title="Twisting facts to suit machines" /><published>2026-10-28T00:00:00+00:00</published><updated>2026-10-28T00:00:00+00:00</updated><id>https://benknoble.github.io/blog/2026/10/28/resist-summary</id><content type="html" xml:base="https://benknoble.github.io/blog/2026/10/28/resist-summary/"><![CDATA[<p>A thought from <a href="https://blog.colinbreck.com/i-dont-want-to-read-what-you-didnt-write/">I Don’t Want to Read What You Didn’t
 Write</a>.</p>
 
 <p>Colin Breck wrote his article in the spirit of <a href="/etiquette/">many others</a> on the LLMish being shoved into our eyeballs. At the end,
@@ -954,146 +1024,4 @@ about?</p>
 
 <p>Please give <a href="https://youtu.be/0-6-f94n_9M?si=Aqe0-lxuWJCc-DsW">“AI made me doubt everything about programming” by Felienne
 Hermans</a> your serious
-attention.</p>]]></content><author><name>D. Ben Knoble</name></author><category term="[&quot;Blog&quot;]" /><category term="llm" /><summary type="html"><![CDATA[(Thanks to Felienne Hermans, esp. “Computer Science Off Course”)]]></summary></entry><entry><title type="html">In Dialogue with “Just a tool”</title><link href="https://benknoble.github.io/blog/2026/09/02/tool-dialogue/" rel="alternate" type="text/html" title="In Dialogue with “Just a tool”" /><published>2026-09-02T00:00:00+00:00</published><updated>2026-09-02T00:00:00+00:00</updated><id>https://benknoble.github.io/blog/2026/09/02/tool-dialogue</id><content type="html" xml:base="https://benknoble.github.io/blog/2026/09/02/tool-dialogue/"><![CDATA[<p>After reading Iris Meredith’s <a href="https://deadsimpletech.com/blog/no-such-thing-as-just-a-tool">There’s no such thing as Just a
-Tool</a>, I was
-reminded of some related work.</p>
-
-<p>If you’ve been thinking along Torvalds’ line (it’s “just a tool”), you might be
-interested in reflecting upon the above article. Meredith gives a fascinating
-analysis of how human–tool combinations are not value-neutral despite how we
-might idealize them. I see clear dialogue here with questions like “Can you
-separate the creator from their work?” and “How do we embody values in our
-technology? Who gets to choose what values are embodied?”</p>
-
-<p>Related work along those themes:</p>
-
-<ul>
-  <li><a href="https://third-bit.com/2026/08/04/rainy-day-thoughts-on-ai/">Greg Wilson’s “Rainy Day Thoughts on
-AI”</a> (first
-mentioned in <a href="/blog/2026/08/15/signal-boost/">Digital Etiquette</a>) opens with Orwell &amp; Dali (creator vs. work).</li>
-  <li>Ruha Benjamin’s excellent book <em>Race After Technology</em> provokes, prods, and
-pokes many of these questions with recent examples, including software built
-on statistical models (from, <em>e.g.</em>, predictive policing and other legal
-system applications to things as supposedly innocuous as Google Maps).</li>
-  <li>I naïvely engaged this question (or maybe sidestepped it) when <a href="/blog/2026/01/29/llms-chat/">thinking about
-LLMs in January</a>: I took the “tool
-conversation” (how to use an LLM effectively) for granted and wished to set it
-aside for a different but related conversation about power and harm. Thanks to
-this post’s impetus, I’m now reconsidering that the 2 conversations fit in the
-same framework—using an LLM engenders different priorities and goals, which
-are evidently related to power and harm. We exercise power to achieve our
-goals, and we might want to decide how to do so while minimizing harm.</li>
-</ul>
-
-<p>I also stumbled across a few related articles (least useful to most):</p>
-
-<ul>
-  <li>
-    <p>Bryan Tan wrote <a href="https://lucidthemes.substack.com/p/ai-is-not-just-a-tool-53557d39bc5e">AI is not “just a
-tool”</a>.
-He asks a few ok questions:</p>
-
-    <blockquote>
-      <p>What does the tool do? What is the scope of its operations? What will it
-replace? How will it effect our lifestyles?</p>
-    </blockquote>
-
-    <p>But, in my view, he performs a kind of
-<a href="https://peoples-things.ghost.io/youre-doing-it-wrong-notes-on-criticism-and-technology-hype/">criti-hype</a>,
-which Cory Doctorow has <a href="https://pluralistic.net/tag/criti-hype/">introduced me to more than
-once</a>. Tan writes</p>
-
-    <blockquote>
-      <p>moralizing about technology can be beside the point. It isn’t necessary in
-this discussion to talk about tech’s inherent goodness or badness. We can
-limit ourselves to pondering its effects. We just have to turn our eyes
-away from how these tools will enable us to shape the world, and start
-looking at how using these tools will shape us.</p>
-    </blockquote>
-
-    <p>and then further, disguised in what appears on the surface to be critical,
-promotes the technology:</p>
-
-    <blockquote>
-      <p>We’re in the nascent days of this technology, where the products that are
-going to shape the future are just now hitting the public at scale in
-their most primitive forms. We’re at a critical juncture where we need to
-think deeply about what some of these effects might be.</p>
-
-      <p>[…]</p>
-
-      <p>[AI’s] arrival brings not one new medium to reckon with, but countless,
-and the obsolescence of just as many.</p>
-    </blockquote>
-
-    <p>So rather than engage with the good questions (such as how we are shaped by
-the human–tool gestalt), he asserts that “AI” will obsolete many media and
-create new ones, that it will shape the future. I suppose that’s vague
-enough to be hard to falsify, and thus probably true. Yet it can’t help but
-leave the “tool” question short.</p>
-  </li>
-  <li>
-    <p><a href="https://christinehaskell.com/">Christine Haskell</a> wrote <a href="https://christinehaskell.substack.com/p/ai-is-not-just-a-tool">AI Is Not Just A
-Tool</a>, which I
-think wants to make a deep point: most tools engage us with our
-reality, while “AI” proposes (or invents!) a different reality. That’s a
-really interesting thesis, from which we ask more questions: who determines
-the shapes of those realities? Whose values are thus embodied? What might
-reality distortions through the lens of these tools do to our psyches?</p>
-
-    <p>Haskell goes on to write about legal and regulatory differences between a tool
-and a system, which naturally calls into question responsibility. Are these
-things inherently <a href="https://aworkinglibrary.com/writing/accountability-sinks">accountability
-sinks</a>, or are there
-other modes? What do we do when things go wrong? Better to understand that
-“systems acting on the public [should be] answerable to the public.” Yet today
-it so often seems our public systems place vastly more burden on harmed
-individuals, and make it harder for them to claim and redress harm, than they
-do to regulate and hold accountable said systems. (Fortunately, <a href="https://www.cbc.ca/radio/podcastnews/who-broke-the-internet-understood-transcripts-listen-1.7611600">this is a
-matter of policy, and policy can
-change</a>.)</p>
-
-    <p>But here’s why I still find this engagement with the tool question not as
-helpful as others: from the second paragraph onward the writing reeks of LLM
-output. I nearly didn’t finish the article, and many sentences become
-meaningless for their flowery. I find this disappointing from such an
-intellectually distinguished individual who prides herself on “keeping values
-in the room.” It’s not that the LLM <em>can’t</em> be helpful in writing; it’s that
-the generated text so clearly distracts from or obscures her useful points. I
-have a hard time discerning which values are in the room with me.</p>
-  </li>
-  <li>
-    <p>Finally, <a href="https://www.frank.computer/">HCI and data visualization and accessibility researcher Frank
-Elavsky</a> wrote <a href="https://www.frank.computer/blog/2025/05/just-a-tool.html">Stop saying that AI is just a
-tool and it only matters how it is
-used</a>. Watch the
-whole talk, too.</p>
-
-    <p>Unsurprisingly, this article takes as given that <a href="https://faculty.cc.gatech.edu/~beki/cs4001/Winner.pdf">“artifacts have
-politics”</a> and
-interrogates how “just a tool” is used. In Elavsky’s conception, it is
-“deceptively misleading,” “deceptively simple,” and “insultingly naive”: in
-other words, might it only serve to shut down or limit the conversation, just
-as Meredith writes? Uttering this phrase doesn’t contribute anything
-meaningful to our current discourse.</p>
-
-    <p>Elavsky is also concerned by the usual follow up, “it matters how you use it.”
-Besides refusing to engage with centuries of thinking about morality (<a href="https://philosophy.stackexchange.com/q/141228">as do
-the answers at time of writing to the StackExchange question “Ethics of using
-AI in creative work”</a>—no
-wonder Felienne Hermans is so concerned with <a href="https://www.felienne.nl/csoc-s01e03/">CS not engaging with other
-fields</a>!), this phrase also participates
-in a tradition of individualism that some credit with destroying community and
-blinding us to structural, systematic change that might solve some of our most
-pressing problems.</p>
-
-    <p>I am thus utterly unsurprised that Elavsky also cites Heidegger as Meredith
-did.</p>
-
-    <p>I won’t summarize all (the rest) of Elavsky’s engagement with this question
-(sneak peaks: getting rid of all pain and flattening our being are not good
-results; find the street’s use for these things; “go and do what machines
-cannot”). Really, you should go read. Engage with the question yourself: what
-tools shape you, and how?</p>
-  </li>
-</ul>]]></content><author><name>D. Ben Knoble</name></author><category term="[&quot;Blog&quot;]" /><category term="llm" /><summary type="html"><![CDATA[After reading Iris Meredith’s There’s no such thing as Just a Tool, I was reminded of some related work.]]></summary></entry></feed>
+attention.</p>]]></content><author><name>D. Ben Knoble</name></author><category term="[&quot;Blog&quot;]" /><category term="llm" /><summary type="html"><![CDATA[(Thanks to Felienne Hermans, esp. “Computer Science Off Course”)]]></summary></entry></feed>
