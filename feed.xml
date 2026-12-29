@@ -1,4 +1,38 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://benknoble.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://benknoble.github.io/" rel="alternate" type="text/html" /><updated>2026-12-28T21:59:05+00:00</updated><id>https://benknoble.github.io/feed.xml</id><title type="html">Junk Drawer</title><subtitle>For all those little papers scattered across your desk</subtitle><author><name>benknoble</name></author><entry><title type="html">Friendly competition in open source</title><link href="https://benknoble.github.io/blog/2026/12/28/rust-git-competition/" rel="alternate" type="text/html" title="Friendly competition in open source" /><published>2026-12-28T00:00:00+00:00</published><updated>2026-12-28T00:00:00+00:00</updated><id>https://benknoble.github.io/blog/2026/12/28/rust-git-competition</id><content type="html" xml:base="https://benknoble.github.io/blog/2026/12/28/rust-git-competition/"><![CDATA[<p>Thoughts from reading <a href="https://jyn.dev/rust-llms-and-open-source-funding/">jyn’s “What should Rust do about AI reimplentations?”</a>.</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://benknoble.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://benknoble.github.io/" rel="alternate" type="text/html" /><updated>2026-12-29T21:06:34+00:00</updated><id>https://benknoble.github.io/feed.xml</id><title type="html">Junk Drawer</title><subtitle>For all those little papers scattered across your desk</subtitle><author><name>benknoble</name></author><entry><title type="html">Open source security</title><link href="https://benknoble.github.io/blog/2026/12/29/oss-security/" rel="alternate" type="text/html" title="Open source security" /><published>2026-12-29T00:00:00+00:00</published><updated>2026-12-29T00:00:00+00:00</updated><id>https://benknoble.github.io/blog/2026/12/29/oss-security</id><content type="html" xml:base="https://benknoble.github.io/blog/2026/12/29/oss-security/"><![CDATA[<p>Synthesis of my own experience and what I hear from others. These ideas are not
+new; maybe repeating them in a different format will help others hear them. I
+doubt the folks causing problems will, though.</p>
+
+<p>Please keep in mind that open source is drowning in security reports, many of
+which are of low quality or not part of the project’s security model even if you
+have reproducible evidence that something goes wrong. (ReDoS is a good example:
+that’s a CVE category that probably should never have been invented. It’s not
+the library’s fault if you shove humongous data quantities or untrusted REs at
+it and it fails spectacularly.)</p>
+
+<p>Folks are stressed, overworked, and underfunded (and you <a href="https://jyn.dev/open-source-projects-are-both-gifts-and-transactions/#you-cannot-pay-for-free-software">don’t really pay for
+open source</a>,
+anyway—<a href="https://latenightlinux.com/linux-dev-time-episode-164/">not in the sense that it gives you some ownership</a><sup id="fnref:1"><a href="#fn:1" class="footnote" rel="footnote" role="doc-noteref">1</a></sup>
+over direction, most of the time). Many have to had to stop their bounty
+programs.</p>
+
+<p>Please make sure to manage your own back-pressure and honor the open source
+social contract: what matters is communities of people working together to build
+stuff. Write your submissions like a human. Talk to the folks behind the
+projects you care about (and consider focusing your security efforts only on
+such projects, where you are doing so to participate in that community—letting
+folks know you’re interested in security work on a project is also a good idea).
+Don’t be another viral JS CVE issue I come across at my workplace.</p>
+
+<h2 id="notes">Notes</h2>
+
+<div class="footnotes" role="doc-endnotes">
+  <ol>
+    <li id="fn:1">
+      <p>“Best to think of it as saying thank you for stuff that’s happened in the
+past rather than having control over the future.” <a href="#fnref:1" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+  </ol>
+</div>]]></content><author><name>D. Ben Knoble</name></author><category term="[&quot;Blog&quot;]" /><category term="open-source" /><category term="git" /><category term="rust" /><summary type="html"><![CDATA[Synthesis of my own experience and what I hear from others. These ideas are not new; maybe repeating them in a different format will help others hear them. I doubt the folks causing problems will, though.]]></summary></entry><entry><title type="html">Friendly competition in open source</title><link href="https://benknoble.github.io/blog/2026/12/28/rust-git-competition/" rel="alternate" type="text/html" title="Friendly competition in open source" /><published>2026-12-28T00:00:00+00:00</published><updated>2026-12-28T00:00:00+00:00</updated><id>https://benknoble.github.io/blog/2026/12/28/rust-git-competition</id><content type="html" xml:base="https://benknoble.github.io/blog/2026/12/28/rust-git-competition/"><![CDATA[<p>Thoughts from reading <a href="https://jyn.dev/rust-llms-and-open-source-funding/">jyn’s “What should Rust do about AI reimplentations?”</a>.</p>
 
 <p>I focused on 2 core themes from jyn’s essays:</p>
 
@@ -1015,13 +1049,4 @@ the LLM pill and detoxed from it? I already know that <em>my</em> ability to con
 with my wife over dinner is better when I have engaged my brain then when I
 passively consume.</p>
 
-<p>So what might using computers do to me? What might using them do to you?</p>]]></content><author><name>D. Ben Knoble</name></author><category term="[&quot;Blog&quot;]" /><category term="llm" /><summary type="html"><![CDATA[The Second Self in conversation with Just a Tool.]]></summary></entry><entry><title type="html">What for?</title><link href="https://benknoble.github.io/blog/2026/09/14/what-for/" rel="alternate" type="text/html" title="What for?" /><published>2026-09-14T00:00:00+00:00</published><updated>2026-09-14T00:00:00+00:00</updated><id>https://benknoble.github.io/blog/2026/09/14/what-for</id><content type="html" xml:base="https://benknoble.github.io/blog/2026/09/14/what-for/"><![CDATA[<p>(Thanks to Felienne Hermans, esp. “Computer Science Off Course”)</p>
-
-<p>What is programming for? For programmer’s pride, or for making things we care
-about?</p>
-
-<p>Who are our heroes? Those who automated murder or those who bend toward justice?</p>
-
-<p>Please give <a href="https://youtu.be/0-6-f94n_9M?si=Aqe0-lxuWJCc-DsW">“AI made me doubt everything about programming” by Felienne
-Hermans</a> your serious
-attention.</p>]]></content><author><name>D. Ben Knoble</name></author><category term="[&quot;Blog&quot;]" /><category term="llm" /><summary type="html"><![CDATA[(Thanks to Felienne Hermans, esp. “Computer Science Off Course”)]]></summary></entry></feed>
+<p>So what might using computers do to me? What might using them do to you?</p>]]></content><author><name>D. Ben Knoble</name></author><category term="[&quot;Blog&quot;]" /><category term="llm" /><summary type="html"><![CDATA[The Second Self in conversation with Just a Tool.]]></summary></entry></feed>
