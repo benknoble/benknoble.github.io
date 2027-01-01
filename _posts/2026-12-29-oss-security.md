@@ -1,6 +1,6 @@
 ---
 title: Open source security
-tags: [ open-source, git, rust ]
+tags: [ open-source ]
 category: [ Blog ]
 ---
 
