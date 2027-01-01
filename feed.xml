@@ -1,4 +1,87 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://benknoble.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://benknoble.github.io/" rel="alternate" type="text/html" /><updated>2027-01-01T15:09:27+00:00</updated><id>https://benknoble.github.io/feed.xml</id><title type="html">Junk Drawer</title><subtitle>For all those little papers scattered across your desk</subtitle><author><name>benknoble</name></author><entry><title type="html">Open source security</title><link href="https://benknoble.github.io/blog/2026/12/29/oss-security/" rel="alternate" type="text/html" title="Open source security" /><published>2026-12-29T00:00:00+00:00</published><updated>2026-12-29T00:00:00+00:00</updated><id>https://benknoble.github.io/blog/2026/12/29/oss-security</id><content type="html" xml:base="https://benknoble.github.io/blog/2026/12/29/oss-security/"><![CDATA[<p>Synthesis of my own experience and what I hear from others. These ideas are not
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://benknoble.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://benknoble.github.io/" rel="alternate" type="text/html" /><updated>2027-01-01T20:43:22+00:00</updated><id>https://benknoble.github.io/feed.xml</id><title type="html">Junk Drawer</title><subtitle>For all those little papers scattered across your desk</subtitle><author><name>benknoble</name></author><entry><title type="html">2027 Goals</title><link href="https://benknoble.github.io/blog/2027/01/01/goals/" rel="alternate" type="text/html" title="2027 Goals" /><published>2027-01-01T00:00:00+00:00</published><updated>2027-01-01T00:00:00+00:00</updated><id>https://benknoble.github.io/blog/2027/01/01/goals</id><content type="html" xml:base="https://benknoble.github.io/blog/2027/01/01/goals/"><![CDATA[<p>A short, probably sensible-only-to-me list of goals. Timeboxed. I’ll also add
+other things as I go.</p>
+
+<p>Guiding principles:</p>
+<ul>
+  <li>Meet good people. Do good work.</li>
+  <li>Keep in touch with folks.</li>
+  <li>Focus on a goal: file distractions away for later.</li>
+</ul>
+
+<p>Timeboxed:</p>
+<ul>
+  <li>3 months (paternity leave):
+    <ul class="task-list">
+      <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />Paint Star Wars minis</li>
+      <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />Work on Git patches (esp. triangular workflow tutorial)</li>
+      <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />Start designing revset notation for Git</li>
+      <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />Read: Finish <em>Wheel of Time</em> reread; work through backlog accumulated last year</li>
+      <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />Give <a href="https://deadsimpletech.com/arca">Arca</a> an honest shot</li>
+      <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />Other sysadmin and coding projects (the list is long)</li>
+      <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />Finish <em>Shadow of Mordor</em> replay</li>
+      <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />Finish <em>Ace Combat 8</em> replay(s)</li>
+      <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />Finish <em>Shadow of War</em>?</li>
+    </ul>
+  </li>
+</ul>
+
+<p>Generally:</p>
+<ul>
+  <li>Work my PT exercises every other day</li>
+  <li>Actively look for local folks: meetups, community groups, unions, etc. (wiki: 2025)
+    <ul>
+      <li>Went to a Charlotte SWE meetup</li>
+    </ul>
+  </li>
+  <li>write more
+    <ul>
+      <li>Git: collected resources and my workflow</li>
+      <li>Critical thinking (wiki: todo/critique)</li>
+      <li>Write about our experience reshaping our digital lives</li>
+      <li>Share our general personal computing expertise/experience</li>
+      <li>Start my book on GUI applications in Racket</li>
+    </ul>
+  </li>
+  <li>Make time for board games (say, 1 big one per month? We play lots of little ones already)</li>
+  <li>Go to USK 2–3 times/week</li>
+  <li>Keep writing fun, useful programs.
+    <ul>
+      <li>Think about where to direct open-source energy: Gentoo, Racket, Git, SourceHut, self-hosted applications</li>
+    </ul>
+  </li>
+  <li>Decrease household food waste</li>
+</ul>
+
+<p>Areas I want to learn more about this year:</p>
+<ul>
+  <li>Linux
+    <ul>
+      <li>Productivity tools: controlling Firefox tabs, dunst/rofi/etc.</li>
+      <li>Email client (aerc) for open source work</li>
+      <li>Setup LSP for ebuilds</li>
+    </ul>
+  </li>
+  <li>Alternative technology
+    <ul>
+      <li><a href="https://euro-stack.com">Euro Stack</a></li>
+      <li><a href="https://sr.ht/">sourcehut</a></li>
+      <li>Email server, domain, etc. (wiki: 2025)</li>
+      <li>VPS or colocated hosting if needed?</li>
+    </ul>
+  </li>
+</ul>
+
+<p>Political ways I can get involved:</p>
+<ul>
+  <li>Book access and general literacy</li>
+  <li>Digital/Mathematical literacy</li>
+  <li>LGBTQIA+ support</li>
+  <li>Local reporting</li>
+  <li>Digital control/privacy; personal computing</li>
+  <li>De-toxifying masculinity</li>
+</ul>
+
+<p>Last Changed: 2027 Jan 01</p>]]></content><author><name>D. Ben Knoble</name></author><category term="[&quot;Blog&quot;]" /><category term="goals" /><summary type="html"><![CDATA[A short, probably sensible-only-to-me list of goals. Timeboxed. I’ll also add other things as I go.]]></summary></entry><entry><title type="html">Open source security</title><link href="https://benknoble.github.io/blog/2026/12/29/oss-security/" rel="alternate" type="text/html" title="Open source security" /><published>2026-12-29T00:00:00+00:00</published><updated>2026-12-29T00:00:00+00:00</updated><id>https://benknoble.github.io/blog/2026/12/29/oss-security</id><content type="html" xml:base="https://benknoble.github.io/blog/2026/12/29/oss-security/"><![CDATA[<p>Synthesis of my own experience and what I hear from others. These ideas are not
 new; maybe repeating them in a different format will help others hear them. I
 doubt the folks causing problems will, though.</p>
 
@@ -954,99 +1037,4 @@ a good way to wrap the above settings?</p>
 </code></pre></div></div>
 
 <p>you need to use the Rust GDB wrapper (typically <code class="language-plaintext highlighter-rouge">rust-gdb</code>) or ignore the
-warning if you don’t plan to debug Rust code.</p>]]></content><author><name>D. Ben Knoble</name></author><category term="[&quot;Blog&quot;]" /><category term="git" /><category term="debugging" /><category term="gdb" /><summary type="html"><![CDATA[Some quick notes on debugging programs like Git with GDB.]]></summary></entry><entry><title type="html">Second Self</title><link href="https://benknoble.github.io/blog/2026/09/20/turkle/" rel="alternate" type="text/html" title="Second Self" /><published>2026-09-20T00:00:00+00:00</published><updated>2026-09-20T00:00:00+00:00</updated><id>https://benknoble.github.io/blog/2026/09/20/turkle</id><content type="html" xml:base="https://benknoble.github.io/blog/2026/09/20/turkle/"><![CDATA[<p><em>The Second Self</em> in conversation with <a href="/blog/2026/09/02/tool-dialogue/">Just a Tool</a>.</p>
-
-<p>Thanks again to Felienne Hermans and Hanna Schraffenberger via <a href="https://www.felienne.nl/csoc-s01e07/">Computer
-Science, Off Course! Episode 2</a>, which
-covered this topic. I listened to the episode on the heels of writing my
-previous post, and wow! What a connection there is.</p>
-
-<p><em>The Second Self</em> is <a href="https://en.wikipedia.org/wiki/Sherry_Turkle#The_Second_Self">Sherry Turkle’s 1984
-book</a> about our
-relationship with computers. There’s so much to unpack, but I want to in
-particular call attention that even back then folks questioned the (now
-Torvaldian?) notion that computers and their programs are “just a tool.”</p>
-
-<p>Hermans says the key concept of Turkle’s book is what a computer does to you,
-what working with a computer happens to you. In the introduction, Turkle makes
-her position clear: “I’m writing against the common view that a computer is
-just a tool.”</p>
-
-<p>Like we saw previously, the use of any tool creates a combined “gestalt”. Both
-parts influence each other, leaving each marked in some way. Turkle’s analysis
-of programmers and programming education of her time shows us that one way
-computer mark programmers is by giving them little fiefdoms. It is exciting and
-awe-inspiring to have a corner of the universe that is utterly, despotically
-mine, which I can shape to my will! For many, it’s a pleasant escape from a
-world that otherwise tries to destroy them. Perhaps, though, it is no surprise
-that this particular phenomenon of absolute power gives rise to real-world
-tyrants who insist on imposing their will on the rest of us. We need only look
-at <a href="/blog/2026/05/07/machines-humans/">who controls the language of LLMs</a>
-or <a href="https://www.iankduncan.com/personal/2026-09-16-sex-ai-and-the-apocalypse/">the supposed intellectual superiors of Silicon Valley</a>
-to see the extrapolation from “control over my personal universe” to “control
-over all people’s universe.”</p>
-
-<p>Of course, computers also provide the means of production, privacy, and
-coordination to dissenters and activists working against authoritarian control.
-Is this all the same reflection of mastery over one’s own dominion, with the
-former the <a href="https://pluralistic.net/2023/09/05/not-that-naomi/#if-the-naomi-be-klein-youre-doing-just-fine">mirror-world warping</a>
-of the latter?</p>
-
-<p>Moreover, as Hermans explains Turkle’s telling, the original AI program
-computer-washed our knowledge of the world. The “computerized knowledge” becomes
-superior (perhaps seen as <a href="https://www.felienne.nl/csoc-s01e09/">more objective</a>?)
-by means of being computerized, a tautology if ever there was one. We’ve
-seen this in the decades since: we readily acknowledge the cultural memes of
-technology affecting knowledge and truth.</p>
-
-<ul>
-  <li>“it must be true, it was on the internet!”</li>
-  <li>“someone was wrong on the internet again”</li>
-</ul>
-
-<p>So we should not be surprised that the LLM project is another (channeling
-Turkle) colonial project that controls and shapes knowledge, how we produce it,
-and which knowledge we value.</p>
-
-<p>As Hermans quotes:</p>
-
-<blockquote>
-  <p>[…] since you cannot really master all the disciplines that you have designs
-on, you need confidence your knowledge makes the traditional wisdom of these
-fields unworthy of serious consideration.</p>
-</blockquote>
-
-<p>Hah! Today’s LLM builders have the hubris to think that the textual average of
-human output (plus or minus their control what goes in and what comes out?)
-somehow represents <em>better</em> than the experts of real fields.</p>
-
-<h2 id="reclaiming-conversation"><a href="https://en.wikipedia.org/wiki/Sherry_Turkle#Reclaiming_Conversation">Reclaiming Conversation</a></h2>
-
-<p>The 2015 title from Turkle looks again at what computers do to us. Hermans cites
-Turkle’s example of mourning:</p>
-
-<blockquote>
-  <p>Does tracking mourning help us to mourn, or does it deflect us because we feel
-we must start and end our story with a number? <strong>Does it limit the stories
-that we tell?</strong></p>
-</blockquote>
-
-<p>(emphasis mine)</p>
-
-<p>I’ll share a personal example that rhymes with Hermans on the podcast: when I
-ask my wife how she slept, she sometimes tells me her Ōura score from memory or
-after checking on her phone. I often respond (perhaps with exasperation…): but
-how do <em>you</em> feel about how you slept? Do you agree with the score or not?</p>
-
-<p>Unfortunately, I fear that Turkle’s question is hard to answer from the inside.
-Thanks to much research, we know that we are particularly bad at evaluating the
-impact of LLMs on ourselves while we use them. Perhaps that is true of all
-computers. I can’t think of anyone I am close to who would claim that their use
-of (say) ChatGPT limits the stories they tell. And yet… mightn’t it? How can we
-even know, since we don’t see the alternate universe in which they told other
-stories? At best, we can perhaps try to compare our conversational ability on
-the LLM pill and detoxed from it? I already know that <em>my</em> ability to converse
-with my wife over dinner is better when I have engaged my brain then when I
-passively consume.</p>
-
-<p>So what might using computers do to me? What might using them do to you?</p>]]></content><author><name>D. Ben Knoble</name></author><category term="[&quot;Blog&quot;]" /><category term="llm" /><summary type="html"><![CDATA[The Second Self in conversation with Just a Tool.]]></summary></entry></feed>
+warning if you don’t plan to debug Rust code.</p>]]></content><author><name>D. Ben Knoble</name></author><category term="[&quot;Blog&quot;]" /><category term="git" /><category term="debugging" /><category term="gdb" /><summary type="html"><![CDATA[Some quick notes on debugging programs like Git with GDB.]]></summary></entry></feed>
