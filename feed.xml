@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://benknoble.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://benknoble.github.io/" rel="alternate" type="text/html" /><updated>2027-01-01T20:43:22+00:00</updated><id>https://benknoble.github.io/feed.xml</id><title type="html">Junk Drawer</title><subtitle>For all those little papers scattered across your desk</subtitle><author><name>benknoble</name></author><entry><title type="html">2027 Goals</title><link href="https://benknoble.github.io/blog/2027/01/01/goals/" rel="alternate" type="text/html" title="2027 Goals" /><published>2027-01-01T00:00:00+00:00</published><updated>2027-01-01T00:00:00+00:00</updated><id>https://benknoble.github.io/blog/2027/01/01/goals</id><content type="html" xml:base="https://benknoble.github.io/blog/2027/01/01/goals/"><![CDATA[<p>A short, probably sensible-only-to-me list of goals. Timeboxed. I’ll also add
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://benknoble.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://benknoble.github.io/" rel="alternate" type="text/html" /><updated>2027-01-02T13:58:42+00:00</updated><id>https://benknoble.github.io/feed.xml</id><title type="html">Junk Drawer</title><subtitle>For all those little papers scattered across your desk</subtitle><author><name>benknoble</name></author><entry><title type="html">2027 Goals</title><link href="https://benknoble.github.io/blog/2027/01/01/goals/" rel="alternate" type="text/html" title="2027 Goals" /><published>2027-01-01T00:00:00+00:00</published><updated>2027-01-01T00:00:00+00:00</updated><id>https://benknoble.github.io/blog/2027/01/01/goals</id><content type="html" xml:base="https://benknoble.github.io/blog/2027/01/01/goals/"><![CDATA[<p>A short, probably sensible-only-to-me list of goals. Timeboxed. I’ll also add
 other things as I go.</p>
 
 <p>Guiding principles:</p>
@@ -12,6 +12,8 @@ other things as I go.</p>
 <ul>
   <li>3 months (paternity leave):
     <ul class="task-list">
+      <li>Spend time with my son</li>
+      <li>Keep up with my people</li>
       <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />Paint Star Wars minis</li>
       <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />Work on Git patches (esp. triangular workflow tutorial)</li>
       <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />Start designing revset notation for Git</li>
@@ -21,6 +23,7 @@ other things as I go.</p>
       <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />Finish <em>Shadow of Mordor</em> replay</li>
       <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />Finish <em>Ace Combat 8</em> replay(s)</li>
       <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />Finish <em>Shadow of War</em>?</li>
+      <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />Work on <a href="/blog/2026/12/28/rust-git-competition/">fixing some Git libification hangups</a>?</li>
     </ul>
   </li>
 </ul>
@@ -49,7 +52,6 @@ other things as I go.</p>
       <li>Think about where to direct open-source energy: Gentoo, Racket, Git, SourceHut, self-hosted applications</li>
     </ul>
   </li>
-  <li>Decrease household food waste</li>
 </ul>
 
 <p>Areas I want to learn more about this year:</p>
@@ -81,7 +83,7 @@ other things as I go.</p>
   <li>De-toxifying masculinity</li>
 </ul>
 
-<p>Last Changed: 2027 Jan 01</p>]]></content><author><name>D. Ben Knoble</name></author><category term="[&quot;Blog&quot;]" /><category term="goals" /><summary type="html"><![CDATA[A short, probably sensible-only-to-me list of goals. Timeboxed. I’ll also add other things as I go.]]></summary></entry><entry><title type="html">Open source security</title><link href="https://benknoble.github.io/blog/2026/12/29/oss-security/" rel="alternate" type="text/html" title="Open source security" /><published>2026-12-29T00:00:00+00:00</published><updated>2026-12-29T00:00:00+00:00</updated><id>https://benknoble.github.io/blog/2026/12/29/oss-security</id><content type="html" xml:base="https://benknoble.github.io/blog/2026/12/29/oss-security/"><![CDATA[<p>Synthesis of my own experience and what I hear from others. These ideas are not
+<p>Last Changed: 2027 Jan 02</p>]]></content><author><name>D. Ben Knoble</name></author><category term="[&quot;Blog&quot;]" /><category term="goals" /><summary type="html"><![CDATA[A short, probably sensible-only-to-me list of goals. Timeboxed. I’ll also add other things as I go.]]></summary></entry><entry><title type="html">Open source security</title><link href="https://benknoble.github.io/blog/2026/12/29/oss-security/" rel="alternate" type="text/html" title="Open source security" /><published>2026-12-29T00:00:00+00:00</published><updated>2026-12-29T00:00:00+00:00</updated><id>https://benknoble.github.io/blog/2026/12/29/oss-security</id><content type="html" xml:base="https://benknoble.github.io/blog/2026/12/29/oss-security/"><![CDATA[<p>Synthesis of my own experience and what I hear from others. These ideas are not
 new; maybe repeating them in a different format will help others hear them. I
 doubt the folks causing problems will, though.</p>
 
